@@ -24,15 +24,14 @@ As métricas e tabelas criadas no Python alimentam o `dashboard_worldcup_2002.pb
 
 Abaixo, as visualizações e interações desenvolvidas na ferramenta:
 
-*(Capturas de tela do dashboard interativo)*
 
-![Visão Geral do Dashboard 1](Captura%20de%20tela%202026-05-29%20154929.png)
+![Visão Geral do Dashboard 1](dashboard1.png)
 
-![Visão Geral do Dashboard 2](Captura%20de%20tela%202026-05-29%20154958.png)
+![Visão Geral do Dashboard 2](dashboard4.png)
 
-![Visão Geral do Dashboard 3](Captura%20de%20tela%202026-05-29%20155135.png)
+![Visão Geral do Dashboard 3](dashboard2.png)
 
-![Visão Geral do Dashboard 4](Captura%20de%20tela%202026-05-29%20161003.jpg)
+![Visão Geral do Dashboard 4](dashboard3.png)
 
 ## 🚀 Como Executar o Projeto Localmente
 1. Realize o clone deste repositório.
